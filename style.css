@@ -8,7 +8,7 @@ body {
   h2{ color: grey; 
     font-family: 'Times New Roman', Times, serif; }
 
-   a { color: slateblue; }
+   a { color: rgb(111, 234, 214); }
 
     nav ul{ background-color: sandybrown;
          mask-border-width: 2px;
